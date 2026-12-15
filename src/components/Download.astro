@@ -70,8 +70,8 @@ const primaryChecksum = primaryPlatform ? checksumUrl(primaryPlatform) : null;
     <div class="meta reveal">
       <p>
         <strong>Version {desktopVersion}</strong> — an early release, still on a
-        <code>0.x</code> version for a reason. It connects to a hub address set when the
-        build is made, and choosing your own hub from the app is on the way. It updates
+        <code>0.x</code> version for a reason. The first time it starts it asks for your
+        hub's address and remembers it; Reset Divan in the tray's menu asks again. It updates
         itself when a new build is published here. <a href={releasesUrl}>Releases on GitHub</a>.
       </p>
       {
